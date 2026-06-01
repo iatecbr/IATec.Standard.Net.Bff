@@ -377,12 +377,10 @@ The only implemented feature domain in the Application layer. All handlers are *
 Implements `ILogDispatcher` (from `IATec.Shared.Domain.Contracts.Dispatcher`).
 
 **Constructs a `LogDto` with:**
-- `ContainerKey` — from `ContainerOption.Key`
+- `ContainerKey` — from `ContainerOption.ContainerId`
 - `Source`, `Owner`, `Action` — caller-provided
-- `Content` — `object?.ToString() ?? string.Empty`
+- `Content` — `content?.ToString() ?? string.Empty`
 - `Date` — `DateTime.UtcNow`
-- `Id` — `string.Empty`
-- `UserId` — `string.Empty`
 
 Then delegates to `ILogService.SendAsync()`.
 
