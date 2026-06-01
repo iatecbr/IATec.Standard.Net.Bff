@@ -288,8 +288,8 @@ In `OptionsExtension.cs`:
 
 | Option Class | Configuration Key | Purpose |
 |--------------|-------------------|---------|
-| `LogServiceOption` | `LogServiceOption` | URL for IATec Log Service |
-| `ContainerOption` | `ContainerOption` | Container metadata for logging dispatcher |
+| `LogServiceOption` | `LogServiceOption.Key` | URL for IATec Log Service |
+| `ContainerOption` | `ContainerOption.Key` | Container metadata for logging dispatcher |
 
 > **Tip:** Add downstream service URL options in `src/Api/Configurations/Extensions/OptionsExtension.cs` for typed injection via `IOptions<T>`.
 
