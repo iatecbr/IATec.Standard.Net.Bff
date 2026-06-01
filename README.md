@@ -381,8 +381,6 @@ Implements `ILogDispatcher` (from `IATec.Shared.Domain.Contracts.Dispatcher`).
 - `Source`, `Owner`, `Action` — caller-provided
 - `Content` — `object?.ToString() ?? string.Empty`
 - `Date` — `DateTime.UtcNow`
-- `Id` — `string.Empty`
-- `UserId` — `string.Empty`
 
 Then delegates to `ILogService.SendAsync()`.
 
